@@ -1,0 +1,31 @@
+note_id,customer_id,note_date,source,intent,note,follow_up_due
+N-001,CUST-001,2026-07-01,Sales,Renewal,"Finance manager asked for benchmark data before renewal planning.",2026-07-18
+N-002,CUST-002,2026-07-06,Customer Success,Adoption,"Operations team reported low usage after regional rollout.",2026-07-12
+N-003,CUST-003,2026-07-08,Partnerships,Integration,"Customer wants to explore deeper ERP integration for subsidiaries.",2026-07-20
+N-004,CUST-004,2026-07-04,Support,Retention,"CFO is concerned about recent payment reliability issues.",2026-07-10
+N-005,CUST-005,2026-07-09,Sales,Expansion,"Procurement lead asked about adding two new business units.",2026-07-22
+N-006,CUST-006,2026-07-02,Customer Success,Adoption,"Manufacturing plant users need more reporting enablement.",2026-07-19
+N-007,CUST-007,2026-07-11,Sales,Expansion,"Regional CFO requested pricing for additional card users.",2026-07-23
+N-008,CUST-008,2026-07-05,Support,Retention,"Customer requested timeline for reimbursement issue resolution.",2026-07-11
+N-009,CUST-009,2026-07-03,Customer Success,Value Review,"Controller is happy with vendor import workflow improvements.",2026-07-24
+N-010,CUST-010,2026-07-12,Implementation,Onboarding,"Admin completed first onboarding milestone and asked for AP training.",2026-07-21
+N-011,CUST-011,2026-07-02,Sales,Adoption,"Owner has not heard back from finance ops since login issue surfaced.",2026-07-09
+N-012,CUST-012,2026-07-09,Sales,Expansion,"VP Finance wants a value review before expanding to Europe team.",2026-07-25
+N-013,CUST-013,2026-07-04,Customer Success,Value Review,"Hotel group is using policy controls consistently across properties.",2026-07-26
+N-014,CUST-014,2026-07-10,Product,Integration,"Robotics team asked for budget sync improvements in next release.",2026-07-27
+N-015,CUST-015,2026-07-04,Support,Retention,"Clinic admins are blocked by approver routing confusion.",2026-07-13
+N-016,CUST-016,2026-07-12,Implementation,Onboarding,"Initial rollout is healthy; finance lead requested training calendar.",2026-07-24
+N-017,CUST-017,2026-07-06,Customer Success,Retention,"Media finance team is reviewing alternatives due to statement issue.",2026-07-12
+N-018,CUST-018,2026-07-04,Support,Retention,"Export operations team escalated vendor payout delay to leadership.",2026-07-10
+N-019,CUST-019,2026-07-08,Sales,Expansion,"Insurance group wants executive business review for global rollout.",2026-07-28
+N-020,CUST-020,2026-07-01,Customer Success,Value Review,"Retail finance team asked for category-level spend insights.",2026-07-19
+N-021,CUST-021,2026-07-08,IT,Integration,"BioLabs IT team is validating SSO and provisioning workflows.",2026-07-23
+N-022,CUST-022,2026-07-03,Customer Success,Adoption,"Construction team needs field-user receipt capture training.",2026-07-20
+N-023,CUST-023,2026-07-12,Implementation,Onboarding,"Analytics startup completed data import and requested success checklist.",2026-07-26
+N-024,CUST-024,2026-07-05,Support,Retention,"Logistics director wants daily updates until payment issue is resolved.",2026-07-11
+N-025,CUST-025,2026-07-06,Customer Success,Value Review,"Energy team requested quarterly governance review.",2026-07-29
+N-026,CUST-026,2026-07-05,Sales,Partnership,"Consulting firm asked about referral partnership for portfolio clients.",2026-07-30
+N-027,CUST-027,2026-07-13,Sales,Expansion,"Airline procurement wants expansion proposal for travel policy rollout.",2026-07-31
+N-028,CUST-028,2026-07-04,Customer Success,Adoption,"Market admins are struggling to activate cards across stores.",2026-07-12
+N-029,CUST-029,2026-07-07,Product,Integration,"IT team requested ERP sync roadmap for finance data exports.",2026-07-24
+N-030,CUST-030,2026-07-04,Support,Retention,"Banking operations team escalated failed settlement with renewal approaching.",2026-07-10

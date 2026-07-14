@@ -1,0 +1,31 @@
+customer_id,company_name,industry,region,account_owner,company_size,annual_recurring_revenue,lifecycle_stage,renewal_date,last_sales_touch
+CUST-001,Aster Foods,Retail,APAC,Priya Sharma,420,84000,Customer,2026-09-15,2026-06-28
+CUST-002,Northstar Logistics,Logistics,North America,Arjun Mehta,900,156000,Customer,2026-08-20,2026-07-03
+CUST-003,HelioTech Systems,Software,Europe,Meera Iyer,260,72000,Expansion,2026-11-05,2026-07-01
+CUST-004,FinEdge Capital,Financial Services,APAC,Rohan Das,780,210000,Customer,2026-07-30,2026-06-21
+CUST-005,BluePeak Pharma,Healthcare,Europe,Ananya Rao,1100,248000,Customer,2026-12-12,2026-07-07
+CUST-006,CedarWorks Manufacturing,Manufacturing,North America,Vikram Nair,640,118000,Customer,2026-10-02,2026-06-19
+CUST-007,Luma Retail Group,Retail,APAC,Priya Sharma,1500,295000,Expansion,2027-01-18,2026-07-09
+CUST-008,OrbitPay Services,Financial Services,Middle East,Rohan Das,520,132000,Customer,2026-08-05,2026-06-30
+CUST-009,GreenGrid Energy,Energy,Europe,Meera Iyer,340,76000,Customer,2026-09-28,2026-06-25
+CUST-010,SummitEd Learning,Education,North America,Ananya Rao,210,48000,Onboarding,2027-02-14,2026-07-11
+CUST-011,UrbanNest Realty,Real Estate,APAC,Vikram Nair,380,66000,Customer,2026-08-28,2026-06-17
+CUST-012,CloudNine SaaS,Software,North America,Arjun Mehta,720,184000,Expansion,2026-11-19,2026-07-08
+CUST-013,Riverstone Hotels,Hospitality,Europe,Priya Sharma,830,124000,Customer,2026-09-02,2026-06-29
+CUST-014,Quantum Robotics,Manufacturing,APAC,Meera Iyer,460,98000,Customer,2027-01-06,2026-07-05
+CUST-015,MetroCare Clinics,Healthcare,North America,Ananya Rao,590,112000,Customer,2026-08-12,2026-06-26
+CUST-016,Atlas Procurement,Professional Services,Middle East,Rohan Das,310,69000,Onboarding,2026-10-25,2026-07-10
+CUST-017,Silverline Media,Media,Europe,Vikram Nair,270,54000,Customer,2026-09-19,2026-06-18
+CUST-018,TradeBridge Exports,Logistics,APAC,Arjun Mehta,680,144000,Customer,2026-07-25,2026-06-20
+CUST-019,Monarch Insurance,Financial Services,Europe,Meera Iyer,1250,310000,Expansion,2026-12-05,2026-07-06
+CUST-020,FreshCart Online,Retail,North America,Priya Sharma,980,198000,Customer,2026-08-18,2026-06-27
+CUST-021,Nova BioLabs,Healthcare,APAC,Ananya Rao,740,167000,Customer,2026-10-10,2026-07-04
+CUST-022,BuildRight Infra,Construction,Middle East,Vikram Nair,880,152000,Customer,2026-09-11,2026-06-24
+CUST-023,Pulse Analytics,Software,Europe,Arjun Mehta,190,51000,Onboarding,2027-03-01,2026-07-12
+CUST-024,Harbor Freight Co,Logistics,North America,Rohan Das,430,88000,Customer,2026-08-01,2026-06-16
+CUST-025,EcoWave Utilities,Energy,APAC,Meera Iyer,570,121000,Customer,2026-11-22,2026-07-02
+CUST-026,Vertex Consulting,Professional Services,Europe,Vikram Nair,240,59000,Customer,2026-09-30,2026-06-23
+CUST-027,Skyline Airlines,Travel,Middle East,Ananya Rao,1350,285000,Expansion,2026-12-20,2026-07-13
+CUST-028,DailyHarvest Markets,Retail,APAC,Priya Sharma,360,63000,Customer,2026-08-08,2026-06-22
+CUST-029,CoreStack IT,Software,North America,Arjun Mehta,810,176000,Customer,2026-10-18,2026-07-05
+CUST-030,CivicBank Union,Financial Services,APAC,Rohan Das,970,232000,Customer,2026-07-29,2026-06-15

@@ -1,0 +1,36 @@
+ticket_id,customer_id,ticket_type,priority,status,sentiment,created_date,days_open
+T-1001,CUST-001,Invoice sync,Medium,Closed,Neutral,2026-06-18,3
+T-1002,CUST-002,Card controls,High,Open,Negative,2026-07-01,13
+T-1003,CUST-002,Approval workflow,Medium,In Progress,Frustrated,2026-07-05,9
+T-1004,CUST-003,API question,Low,Closed,Positive,2026-06-25,2
+T-1005,CUST-004,Payment failure,Critical,Escalated,Frustrated,2026-07-03,11
+T-1006,CUST-004,Receipt upload,High,Open,Negative,2026-07-07,7
+T-1007,CUST-005,Role permissions,Medium,Closed,Neutral,2026-06-20,4
+T-1008,CUST-006,Export report,Low,Closed,Positive,2026-06-28,1
+T-1009,CUST-007,Multi-entity setup,Medium,In Progress,Neutral,2026-07-08,6
+T-1010,CUST-008,Reimbursement delay,High,Open,Negative,2026-07-04,10
+T-1011,CUST-009,Vendor import,Medium,Closed,Neutral,2026-06-19,5
+T-1012,CUST-010,Onboarding question,Low,Closed,Positive,2026-07-09,1
+T-1013,CUST-011,Login issue,Medium,Open,Negative,2026-07-06,8
+T-1014,CUST-012,Integration mapping,Medium,Closed,Positive,2026-06-30,2
+T-1015,CUST-013,Policy setup,Low,Closed,Neutral,2026-07-01,2
+T-1016,CUST-014,Budget sync,Medium,In Progress,Neutral,2026-07-10,4
+T-1017,CUST-015,Approver routing,High,Open,Frustrated,2026-07-02,12
+T-1018,CUST-015,Mobile app bug,Medium,Closed,Neutral,2026-06-24,3
+T-1019,CUST-016,Implementation help,Low,Closed,Positive,2026-07-11,1
+T-1020,CUST-017,Statement mismatch,High,Open,Negative,2026-07-05,9
+T-1021,CUST-018,Vendor payout,High,Escalated,Frustrated,2026-07-01,13
+T-1022,CUST-018,Approval delay,Medium,Open,Negative,2026-07-08,6
+T-1023,CUST-019,Custom report,Low,Closed,Positive,2026-07-02,1
+T-1024,CUST-020,Spend category,Medium,Closed,Neutral,2026-06-27,4
+T-1025,CUST-021,SSO setup,Medium,In Progress,Neutral,2026-07-09,5
+T-1026,CUST-022,Receipt policy,Low,Closed,Neutral,2026-06-26,2
+T-1027,CUST-023,Onboarding import,Low,Closed,Positive,2026-07-12,1
+T-1028,CUST-024,Payment status,Critical,Escalated,Frustrated,2026-07-02,12
+T-1029,CUST-025,Department budgets,Medium,Closed,Positive,2026-06-29,3
+T-1030,CUST-026,CSV export,Low,Closed,Neutral,2026-07-03,2
+T-1031,CUST-027,Travel policy,Medium,In Progress,Positive,2026-07-10,4
+T-1032,CUST-028,Card activation,High,Open,Negative,2026-07-06,8
+T-1033,CUST-029,ERP sync,Medium,Closed,Neutral,2026-07-01,3
+T-1034,CUST-030,Failed settlement,Critical,Escalated,Frustrated,2026-07-03,11
+T-1035,CUST-030,Bulk upload,High,Open,Negative,2026-07-09,5
